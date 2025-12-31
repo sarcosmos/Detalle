@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Detalle Especial</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Pantalla inicial -->
+    <div id="initial-screen" class="screen active">
+        <div class="initial-content">
+            <h1 class="fade-in">Hola, este detalle es para ti <3 </h1>
+            <button id="start-btn" class="start-button pulse">Haz clic</button>
+        </div>
+    </div>
+
+<!-- Pantalla principal con animación -->
+<div id="main-screen" class="screen">
+
+    <div>
+        <div id="lyrics-text" class="lyrics-text"></div>
+    </div>
+
+</div>
+
+    <!-- Audio element -->
+    <audio id="audio-player" preload="auto">
+        <source src="assets/oh-que-sera.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
